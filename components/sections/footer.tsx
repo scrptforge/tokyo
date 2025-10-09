@@ -15,24 +15,23 @@ const quickLinks = [
 const contactDetails = [
   {
     label: "Studio",
-    value: "302 Orbit Heights, New Town, Kolkata",
+    value: "P19 East Kamalapur, Dum Dum, Kolkata-700 078",
   },
   {
     label: "Email",
-    value: "hello@tokyocrafted.com",
-    href: "mailto:hello@tokyocrafted.com",
+    value: "ashish@tokyocrafted.com",
+    href: "mailto:ashish@tokyocrafted.com",
   },
   {
     label: "Phone",
-    value: "+91 99999 99999",
-    href: "tel:+919999999999",
+    value: "+91 8899-994-442",
+    href: "tel:+918899994442",
   },
 ];
 
 const socialLinks = [
-  { label: "Instagram", href: "https://www.instagram.com/" },
-  { label: "Pinterest", href: "https://www.pinterest.com/" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/" },
+  { label: "Instagram", href: "https://www.instagram.com/tokyo.crafted/" },
+  { label: "Facebook", href: "https://www.facebook.com/people/Tokyo-Crafted/61581324677623/" },
 ];
 
 export function FooterSection() {
@@ -53,9 +52,6 @@ export function FooterSection() {
                 className="h-14 w-auto"
                 priority
               />
-              <p className="text-sm leading-relaxed sm:text-base">
-                Factory-finished interiors that weave Kolkata&apos;s warmth with global design cues. Crafted for everyday rituals and lifelong memories.
-              </p>
             </div>
             <Link
               href="/workgallery"
@@ -67,35 +63,22 @@ export function FooterSection() {
 
           <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.1fr_0.9fr_1fr] lg:gap-12">
             <div className="space-y-4">
-              <h3 className={`${displayFont.className} text-2xl text-[#7c330e]`}>
+              <h3
+                className={`${displayFont.className} text-2xl text-[#7c330e]`}
+              >
                 Stay in the loop
               </h3>
               <p className="max-w-sm text-sm leading-relaxed sm:text-base">
-                Receive quarterly project drops, material stories, and invites to walkthroughs across the city.
+                Receive quarterly project drops, material stories, and invites
+                to walkthroughs across the city.
               </p>
-              <form className="flex max-w-md flex-col gap-3 sm:flex-row">
-                <label htmlFor="footer-email" className="sr-only">
-                  Email address
-                </label>
-                <input
-                  id="footer-email"
-                  type="email"
-                  required
-                  placeholder="Email address"
-                  className="w-full rounded-full border border-[#f2d5aa] bg-white/90 px-5 py-3 text-sm text-[#5b4633] outline-none transition focus:border-[#d89855] focus:ring-2 focus:ring-[#d89855]/40"
-                />
-                <button
-                  type="submit"
-                  className="inline-flex items-center justify-center rounded-full bg-[#9c4a17] px-6 py-3 text-xs font-semibold uppercase tracking-[0.3em] text-[#fef7eb] transition hover:-translate-y-0.5 hover:bg-[#7c330e]"
-                >
-                  Join
-                </button>
-              </form>
             </div>
 
             <div className="grid grid-cols-2 gap-8 text-sm uppercase tracking-[0.25em] text-[#7c330e] sm:gap-12">
               <div className="space-y-3">
-                <h4 className="text-xs font-semibold text-[#9c4a17]">Navigate</h4>
+                <h4 className="text-xs font-semibold text-[#9c4a17]">
+                  Navigate
+                </h4>
                 <ul className="space-y-3 text-[0.75rem] sm:text-xs">
                   {quickLinks.map((item) => (
                     <li key={item.href}>
@@ -110,7 +93,9 @@ export function FooterSection() {
                 </ul>
               </div>
               <div className="space-y-3">
-                <h4 className="text-xs font-semibold text-[#9c4a17]">Connect</h4>
+                <h4 className="text-xs font-semibold text-[#9c4a17]">
+                  Connect
+                </h4>
                 <ul className="space-y-3 text-[0.75rem] sm:text-xs">
                   {socialLinks.map((item) => (
                     <li key={item.href}>
@@ -155,7 +140,10 @@ export function FooterSection() {
           </div>
 
           <div className="flex flex-col gap-4 rounded-[2rem] border border-[#f2d5aa] bg-[#fff2dc]/80 px-6 py-4 text-xs uppercase tracking-[0.28em] text-[#9c4a17] sm:flex-row sm:items-center sm:justify-between">
-            <p>© {new Date().getFullYear()} Tokyo Crafted Interiors. All rights reserved.</p>
+            <p>
+              © {new Date().getFullYear()} Tokyo Crafted Interiors. All rights
+              reserved.
+            </p>
             <div className="flex flex-wrap gap-3">
               <Link href="#" className="transition hover:text-[#7c330e]">
                 Privacy policy

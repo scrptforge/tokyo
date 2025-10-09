@@ -9,77 +9,85 @@ import { cn } from "@/lib/utils";
 
 const galleryItems = [
   {
-    id: "residence-serenity",
-    title: "Serenity Studio Loft",
+    id: "sunlit-living-atelier",
+    title: "Sunlit Living Atelier",
     location: "Ballygunge",
     description:
-      "A layered living zone with textured walls, sculpted seating, and diffused lighting for slow evenings.",
-    image: "/wg1.png",
+      "Rounded seating, linen drapery, and layered lighting shape a serene lounge for unhurried mornings.",
+    image: "/wgliving.jpeg",
     layoutClass: "sm:col-span-6 lg:col-span-7 lg:row-span-2",
   },
   {
-    id: "heritage-dining",
-    title: "Heritage Dining Suite",
+    id: "panoramic-lounge",
+    title: "Panoramic Lounge Suite",
     location: "Salt Lake",
     description:
-      "Handcrafted joinery and brushed brass highlights anchor a dining space that bridges nostalgia and new rituals.",
-    image: "/wg2.png",
+      "A wraparound sofa frames city views, softened by wool rugs and sculptural side tables.",
+    image: "/wgliving2.jpeg",
     layoutClass: "sm:col-span-6 lg:col-span-5",
   },
   {
-    id: "atelier-work",
-    title: "Atelier Work Nook",
+    id: "resonant-dining",
+    title: "Resonant Dining Gallery",
     location: "New Town",
     description:
-      "Acoustic paneling and modular storage create a focus-friendly studio for illustrators and makers.",
-    image: "/wg3.png",
+      "Fluted walls, pendant cascades, and a smoked-oak table cultivate a culinary theatre for gatherings.",
+    image: "/wgdining.jpeg",
     layoutClass: "sm:col-span-6 lg:col-span-5 lg:row-span-2",
   },
   {
-    id: "artisan-bedroom",
-    title: "Artisan Bedroom",
-    location: "Park Street",
+    id: "terracotta-kitchen",
+    title: "Terracotta Chef's Kitchen",
+    location: "Hindustan Park",
     description:
-      "Warm timber grains, boucle textures, and a linen canopy tune this retreat for restorative sleep.",
-    image: "/wg4.png",
+      "Clay-toned cabinetry and brass hardware pair with open shelving for everyday rituals on display.",
+    image: "/wgkitchen.jpeg",
     layoutClass: "sm:col-span-6 lg:col-span-7",
   },
   {
-    id: "café-corner",
-    title: "Neighbourhood Café",
-    location: "Southern Avenue",
+    id: "canopy-bedroom",
+    title: "Canopy Bedroom Retreat",
+    location: "Alipore",
     description:
-      "Curved counters, terrazzo floors, and custom lighting stage a welcoming café for all-day crowds.",
-    image: "/wg5.png",
-    layoutClass: "sm:col-span-6 lg:col-span-8",
-  },
-  {
-    id: "reading-lounge",
-    title: "Reading Lounge",
-    location: "Eco Park",
-    description:
-      "Sunken seating and soft illumination frame a cocoon for long conversations and weekend reads.",
-    image: "/wg6.png",
-    layoutClass: "sm:col-span-6 lg:col-span-4",
-  },
-
-  {
-    id: "wellness-studio",
-    title: "Wellness Studio",
-    location: "Rajarhat",
-    description:
-      "Minimal distractions and natural materials cultivate a space for mindful movement and meditation.",
-    image: "/wg10.png",
+      "A soaring headboard, layered neutrals, and diffused bedside glow invite restful evenings.",
+    image: "/wgbedroom.jpeg",
     layoutClass: "sm:col-span-6 lg:col-span-4",
   },
   {
-    id: "urban-terrace",
-    title: "Urban Terrace",
-    location: "Camac Street",
+    id: "twin-suite",
+    title: "Twin Suite Haven",
+    location: "Tollygunge",
     description:
-      "Weathered wood, climbing greens, and warm lighting transform a rooftop into an intimate garden escape.",
-    image: "/wg9.png",
+      "Mirrored millwork and twin pendants compose a playful, balanced retreat for siblings.",
+    image: "/wgbedroom2.jpeg",
+    layoutClass: "sm:col-span-6 lg:col-span-4",
+  },
+  {
+    id: "gallery-bedroom",
+    title: "Gallery Bedroom Studio",
+    location: "Park Circus",
+    description:
+      "Curated art, sage walls, and a bespoke study nook create a hybrid space for rest and reflection.",
+    image: "/wgbedroompainting.jpeg",
+    layoutClass: "sm:col-span-6 lg:col-span-4",
+  },
+  {
+    id: "sofa-niche",
+    title: "Sofa Niche Library",
+    location: "Prince Anwar Shah Road",
+    description:
+      "Textured upholstery and concealed lighting define a reading corner for quiet interludes.",
+    image: "/wgsofa.jpeg",
     layoutClass: "sm:col-span-6 lg:col-span-8",
+  },
+  {
+    id: "wardrobe-suite",
+    title: "Wardrobe Suite Lounge",
+    location: "Lake Gardens",
+    description:
+      "Custom cabinetry, mirrored portals, and ambient lighting make daily dressing feel indulgent.",
+    image: "/wgwardrobe.jpeg",
+    layoutClass: "sm:col-span-6 lg:col-span-4",
   },
 ];
 
@@ -124,7 +132,7 @@ export function WorkGallerySection({ mode = "home" }: WorkGallerySectionProps) {
             </p>
           </div>
           {isPage ? (
-            <div className="flex gap-3 text-xs font-semibold uppercase tracking-[0.28em] text-[#7c330e]">
+            <div className="flex gap-3 flex-wrap text-xs font-semibold uppercase tracking-[0.28em] text-[#7c330e]">
               <span className="rounded-full border border-[#f2d5aa] bg-[#fff1dc] px-4 py-2">
                 Residences
               </span>

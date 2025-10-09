@@ -46,7 +46,9 @@ export function ContactSection() {
               visible: { opacity: 1, y: 0 },
             }}
           >
-            Share your floor plan, inspiration, or simply an idea. Our team will craft a personalised walkthrough with mood boards, material palettes, and a transparent project roadmap.
+            Share your floor plan, inspiration, or simply an idea. Our team will
+            craft a personalised walkthrough with mood boards, material
+            palettes, and a transparent project roadmap.
           </motion.p>
           <motion.div
             className="flex flex-wrap justify-center gap-4 text-sm font-semibold uppercase tracking-[0.25em]"
@@ -60,7 +62,7 @@ export function ContactSection() {
             }}
           >
             <motion.a
-              href="mailto:hello@tokyocrafted.com"
+              href="mailto:ashish@tokyocrafted.com"
               className="flex items-center gap-2 rounded-full bg-[#7c330e] px-6 py-3 text-[#fef7eb] transition hover:-translate-y-0.5 hover:bg-[#63270b]"
               variants={{
                 hidden: { opacity: 0, scale: 0.8 },
@@ -70,10 +72,10 @@ export function ContactSection() {
               whileTap={{ scale: 0.95 }}
             >
               <Mail size={16} />
-              hello@tokyocrafted.com
+              ashish@tokyocrafted.com
             </motion.a>
             <motion.a
-              href="tel:+919999999999"
+              href="tel:+918899994442"
               className="flex items-center gap-2 rounded-full border border-[#7c330e] px-6 py-3 text-[#7c330e] transition hover:bg-[#f6ddba]"
               variants={{
                 hidden: { opacity: 0, scale: 0.8 },
@@ -83,22 +85,8 @@ export function ContactSection() {
               whileTap={{ scale: 0.95 }}
             >
               <Phone size={16} />
-              +91 99999 99999
+              +91 8899-994-442
             </motion.a>
-            <motion.div
-              variants={{
-                hidden: { opacity: 0, scale: 0.8 },
-                visible: { opacity: 1, scale: 1 },
-              }}
-            >
-              <Link
-                href="https://maps.app.goo.gl/"
-                className="flex items-center gap-2 rounded-full border border-[#7c330e] px-6 py-3 text-[#7c330e] transition hover:bg-[#f6ddba]"
-              >
-                <MapPin size={16} />
-                Visit Studio
-              </Link>
-            </motion.div>
           </motion.div>
         </motion.div>
       </div>
